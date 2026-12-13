@@ -1,55 +1,59 @@
+# ZAKARIAA ADLI
+
 <div align="center">
   <img src="assets/zakariaa-adli-banner.svg" alt="ZAKARIAA ADLI — Full-Stack Developer" width="100%"/>
 </div>
 
 <p align="center">
-  I'm a full-stack developer who turns ideas into polished web apps — responsive front-ends, clean UI, and solid back-ends backed by well-designed databases. Software engineering, AI, and web development drive my daily work.
+  I turn ideas into polished web apps — responsive front-ends, clean UI, and solid back-ends backed by well-designed databases. Software engineering, AI, and web development drive my daily work.
 </p>
 
 ## About Me
-- Full-stack developer using **Python**, **JavaScript**, **TypeScript**, **PHP/Laravel**, **HTML/CSS**, **SQL**.
-- Love performance, usability, and maintainable code. Interested in software engineering, AI, and creative tech.
+- I build applications spanning **Python**, **JavaScript**, **TypeScript**, **PHP/Laravel**, **HTML/CSS**, **SQL**.
+- I love performance, usability, and maintainable code. Interested in software engineering, AI, and creative tech.
 
-## Languages & Technologies
-### Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,php,html,css,sql" alt="Python, JavaScript, TypeScript, PHP, HTML, CSS, SQL" />
-</p>
+## Technologies & Tools
 
-### Frontend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,esbuild" alt="React, Next.js, Tailwind CSS, Vite, esbuild" />
-</p>
+<div align="center">
 
-### Backend & Data
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,mysql,postgresql,prisma,sqlite" alt="Laravel, MySQL, PostgreSQL, Prisma, SQLite" />
-</p>
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=python" alt="Python" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=typescript" alt="TypeScript" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=php" alt="PHP" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=html" alt="HTML" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=css" alt="CSS" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=sql" alt="SQL" width="20" height="20"/>
+  </p>
 
-### Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,npm,vercel,vite,tailwindcss,postcss" alt="Git, GitHub, npm, Vercel, Vite, Tailwind CSS, PostCSS" />
-</p>
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=react" alt="React" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=tailwindcss" alt="Tailwind CSS" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=esbuild" alt="esbuild" width="20" height="20"/>
+  </p>
 
-## Frameworks & Tools
-- **React** – Next.js pages, component libraries
-- **Next.js** – SSR/SSG, API routes
-- **Laravel** – PHP backend, Artisan tasks
-- **Tailwind CSS** – utility-first styling
-- **Vite** – fast dev server
-- **Git** & **GitHub** – version control & hosting
-- **PostgreSQL** – primary relational store
-- **Prisma** – ORM used in several projects
-- **npm / Yarn** – package management
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=postgresql" alt="PostgreSQL" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" width="20" height="20"/>
+  </p>
 
-## Programming Languages
-Python, JavaScript, TypeScript, PHP, HTML, CSS, SQL
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=git" alt="Git" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=npm" alt="npm" width="20" height="20"/>
+    <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" width="20" height="20"/>
+  </p>
+
+</div>
 
 ## Social Links
-<p align="center">
-  <a href="https://github.com/Zakariaa-Adli"><img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=F4F2EC" alt="GitHub — @Zakariaa-Adli"></a>
-  <a href="https://www.instagram.com/zkr_ad/"><img src="https://img.shields.io/badge/Instagram-0A0A0A?style=for-the-badge&logo=instagram&logoColor=F4F2EC" alt="Instagram — @zkr_ad"></a>
-  <a href="https://x.com/zkr_ad"><img src="https://img.shields.io/badge/X-0A0A0A?style=for-the-badge&logo=x&logoColor=F4F2EC" alt="X — @zkr_ad"></a>
-</p>
+<a href="https://github.com/Zakariaa-Adli"><img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=F4F2EC" alt="GitHub — @Zakariaa-Adli"></a>
+<a href="https://www.instagram.com/zkr_ad/">Instagram — @zkr_ad</a>
+<a href="https://x.com/zkr_ad"><img src="https://img.shields.io/badge/X-0A0A0A?style=for-the-badge&logo=x&logoColor=F4F2EC" alt="X — @zkr_ad"></a>
 
 *Building with purpose. Improving with every project.*
