@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/zakariaa-adli-banner.svg" alt="ZAKARIAA ADLI — Full-Stack Developer" width="100%" />
+</p>
+
+<p align="center">
   I turn ideas into polished web apps — responsive front-ends, clean UI, and solid back-ends backed by well-designed databases. Software engineering, AI, and web development drive my daily work.
 </p>
 
@@ -44,8 +48,11 @@
 </div>
 
 ## Social Links
-<a href="https://github.com/Zakariaa-Adli"><img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=F4F2EC" alt="GitHub — @Zakariaa-Adli"></a>
-<a href="https://www.instagram.com/zkr_ad/">Instagram — @zkr_ad</a>
-<a href="https://x.com/zkr_ad"><img src="https://img.shields.io/badge/X-0A0A0A?style=for-the-badge&logo=x&logoColor=F4F2EC" alt="X — @zkr_ad"></a>
+
+<p align="center">
+  <a href="https://github.com/Zakariaa-Adli"><img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=F4F2EC" alt="GitHub — @Zakariaa-Adli" /></a>
+  <a href="https://www.instagram.com/zkr_ad/"><img src="https://img.shields.io/badge/Instagram-0A0A0A?style=for-the-badge&logo=instagram&logoColor=F4F2EC" alt="Instagram — @zkr_ad" /></a>
+  <a href="https://x.com/zkr_ad"><img src="https://img.shields.io/badge/X-0A0A0A?style=for-the-badge&logo=x&logoColor=F4F2EC" alt="X — @zkr_ad" /></a>
+</p>
 
 *Building with purpose. Improving with every project.*
