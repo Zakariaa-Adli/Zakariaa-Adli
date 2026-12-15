@@ -53,6 +53,7 @@
   <a href="https://github.com/Zakariaa-Adli"><img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=F4F2EC" alt="GitHub — @Zakariaa-Adli" /></a>
   <a href="https://www.instagram.com/zkr_ad/"><img src="https://img.shields.io/badge/Instagram-0A0A0A?style=for-the-badge&logo=instagram&logoColor=F4F2EC" alt="Instagram — @zkr_ad" /></a>
   <a href="https://x.com/zkr_ad"><img src="https://img.shields.io/badge/X-0A0A0A?style=for-the-badge&logo=x&logoColor=F4F2EC" alt="X — @zkr_ad" /></a>
+  <a href="https://www.linkedin.com/in/zakariaa-adli-81935a395/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=F4F2EC" alt="LinkedIn — Zakariaa Adli" /></a>
 </p>
 
 *Building with purpose. Improving with every project.*
