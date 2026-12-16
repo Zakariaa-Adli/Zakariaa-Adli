@@ -51,7 +51,7 @@
 
 <p align="center">
   <a href="mailto:zakariaaadlii@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email — zakariaaadlii@gmail.com" /></a>
-  <a href="https://www.instagram.com/zkr_ad/"><img src="https://img.shields.io/badge/Instagram-F58529-8134AF?style=for-the-badge&logo=instagram&logoColor=FFFFFF" alt="Instagram — @zkr_ad" /></a>
+  <a href="https://www.instagram.com/zkr_ad/"><img src="https://img.shields.io/badge/Instagram-F58529?style=for-the-badge&logo=instagram&logoColor=FFFFFF&colorA=F58529&colorB=8134AF" alt="Instagram — @zkr_ad" /></a>
   <a href="https://x.com/zkr_ad"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X — @zkr_ad" /></a>
   <a href="https://www.linkedin.com/in/zakariaa-adli-81935a395/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn — Zakariaa Adli" /></a>
 </p>
