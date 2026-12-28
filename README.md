@@ -12,40 +12,27 @@
 
 ## Technologies & Tools
 
-<div align="center">
-
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=python" alt="Python" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=typescript" alt="TypeScript" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=php" alt="PHP" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=html" alt="HTML" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=css" alt="CSS" width="40" height="40"/>
-  </p>
-
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=react" alt="React" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=tailwindcss" alt="Tailwind CSS" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="40" height="40"/>
-  </p>
-
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=postgresql" alt="PostgreSQL" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" width="40" height="40"/>
-  </p>
-
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=npm" alt="npm" width="40" height="40"/>
-    <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" width="40" height="40"/>
-  </p>
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=typescript" alt="TypeScript" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=php" alt="PHP" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=react" alt="React" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=tailwindcss" alt="Tailwind CSS" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=postgresql" alt="PostgreSQL" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=npm" alt="npm" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" width="40" height="40"/>
+</p>
 
 ## Social Links
 
